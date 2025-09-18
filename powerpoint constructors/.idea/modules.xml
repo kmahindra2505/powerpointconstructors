@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Constructor Chaning/Constructor Chaning.iml" filepath="$PROJECT_DIR$/Constructor Chaning/Constructor Chaning.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Copyconstructor/Copyconstructor.iml" filepath="$PROJECT_DIR$/Copyconstructor/Copyconstructor.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DefaultZeroParametrized/DefaultZeroParametrized.iml" filepath="$PROJECT_DIR$/DefaultZeroParametrized/DefaultZeroParametrized.iml" />
+      <module fileurl="file://$PROJECT_DIR$/EXAMPLEP/EXAMPLEP.iml" filepath="$PROJECT_DIR$/EXAMPLEP/EXAMPLEP.iml" />
+      <module fileurl="file://$PROJECT_DIR$/EXAMPLEP1/EXAMPLEP1.iml" filepath="$PROJECT_DIR$/EXAMPLEP1/EXAMPLEP1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Methodconstructorreusability/Methodconstructorreusability.iml" filepath="$PROJECT_DIR$/Methodconstructorreusability/Methodconstructorreusability.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PARAMETERCONSTRUCTOR/PARAMETERCONSTRUCTOR.iml" filepath="$PROJECT_DIR$/PARAMETERCONSTRUCTOR/PARAMETERCONSTRUCTOR.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PracticeProgram/PracticeProgram.iml" filepath="$PROJECT_DIR$/PracticeProgram/PracticeProgram.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Privatezeroparametrized/Privatezeroparametrized.iml" filepath="$PROJECT_DIR$/Privatezeroparametrized/Privatezeroparametrized.iml" />
+      <module fileurl="file://$PROJECT_DIR$/REALWORLDEXAPMLE/REALWORLDEXAPMLE.iml" filepath="$PROJECT_DIR$/REALWORLDEXAPMLE/REALWORLDEXAPMLE.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SUBEXAMPLE/SUBEXAMPLE.iml" filepath="$PROJECT_DIR$/SUBEXAMPLE/SUBEXAMPLE.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Singelton/Singelton.iml" filepath="$PROJECT_DIR$/Singelton/Singelton.iml" />
+      <module fileurl="file://$PROJECT_DIR$/THISNCONSTRUCTOR/THISNCONSTRUCTOR.iml" filepath="$PROJECT_DIR$/THISNCONSTRUCTOR/THISNCONSTRUCTOR.iml" />
+      <module fileurl="file://$PROJECT_DIR$/constructor overloading/constructor overloading.iml" filepath="$PROJECT_DIR$/constructor overloading/constructor overloading.iml" />
+      <module fileurl="file://$PROJECT_DIR$/copyrealworld/copyrealworld.iml" filepath="$PROJECT_DIR$/copyrealworld/copyrealworld.iml" />
+      <module fileurl="file://$PROJECT_DIR$/eager singelton/eager singelton.iml" filepath="$PROJECT_DIR$/eager singelton/eager singelton.iml" />
+      <module fileurl="file://$PROJECT_DIR$/factory method/factory method.iml" filepath="$PROJECT_DIR$/factory method/factory method.iml" />
+      <module fileurl="file://$PROJECT_DIR$/module/module.iml" filepath="$PROJECT_DIR$/module/module.iml" />
+      <module fileurl="file://$PROJECT_DIR$/powerpoint constructors.iml" filepath="$PROJECT_DIR$/powerpoint constructors.iml" />
+      <module fileurl="file://$PROJECT_DIR$/private parameterized constructor/private parameterized constructor.iml" filepath="$PROJECT_DIR$/private parameterized constructor/private parameterized constructor.iml" />
+      <module fileurl="file://$PROJECT_DIR$/protectedzeroparameterized/protectedzeroparameterized.iml" filepath="$PROJECT_DIR$/protectedzeroparameterized/protectedzeroparameterized.iml" />
+      <module fileurl="file://$PROJECT_DIR$/publiczeroparameterized/publiczeroparameterized.iml" filepath="$PROJECT_DIR$/publiczeroparameterized/publiczeroparameterized.iml" />
+    </modules>
+  </component>
+</project>

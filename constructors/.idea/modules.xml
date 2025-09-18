@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/CONSTRUCTORS.iml" filepath="$PROJECT_DIR$/CONSTRUCTORS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DefaultConstructor/DefaultConstructor.iml" filepath="$PROJECT_DIR$/DefaultConstructor/DefaultConstructor.iml" />
+      <module fileurl="file://$PROJECT_DIR$/parameterized constructor/defaultparameterizesconstructor/defaultparameterizesconstructor.iml" filepath="$PROJECT_DIR$/parameterized constructor/defaultparameterizesconstructor/defaultparameterizesconstructor.iml" />
+      <module fileurl="file://$PROJECT_DIR$/explicitdefaultConstructor/explicitdefaultConstructor.iml" filepath="$PROJECT_DIR$/explicitdefaultConstructor/explicitdefaultConstructor.iml" />
+      <module fileurl="file://$PROJECT_DIR$/parameterized constructor/parameterized constructor.iml" filepath="$PROJECT_DIR$/parameterized constructor/parameterized constructor.iml" />
+      <module fileurl="file://$PROJECT_DIR$/parameterized constructor/privateprameterizedconstructor/privateprameterizedconstructor.iml" filepath="$PROJECT_DIR$/parameterized constructor/privateprameterizedconstructor/privateprameterizedconstructor.iml" />
+      <module fileurl="file://$PROJECT_DIR$/parameterized constructor/publicparameterizedconstructor/publicparameterizedconstructor.iml" filepath="$PROJECT_DIR$/parameterized constructor/publicparameterizedconstructor/publicparameterizedconstructor.iml" />
+    </modules>
+  </component>
+</project>
